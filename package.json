@@ -1,0 +1,10 @@
+{
+  "name": "reactform-root",
+  "private": true,
+  "version": "0.0.0",
+  "scripts": {
+    "dev": "cd reactform && npm run dev",
+    "build": "cd reactform && npm run build",
+    "preview": "cd reactform && npm run preview"
+  }
+}
